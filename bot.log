@@ -1,0 +1,27 @@
+2026-01-09 11:51:01,606 - INFO - Logger setup complete - Test log
+2026-01-09 11:52:40,122 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-01-09 11:52:41,124 - INFO - Market order placed successfully: 123456789
+2026-01-09 11:52:55,840 - INFO - Placing LIMIT order: SELL 0.002 BTCUSDT @ 60000.0
+2026-01-09 11:52:56,843 - INFO - Limit order placed successfully: 123456789
+2026-01-09 11:54:24,062 - INFO - Placing STOP_LIMIT order: SELL 0.001 BTCUSDT | Stop: 55000.0 | Limit: 54900.0
+2026-01-09 11:54:25,063 - INFO - Stop-Limit order placed successfully: Order ID 123456789
+2026-01-09 11:54:44,312 - INFO - Placing OCO order: SELL 0.001 BTCUSDT | TP: 65000.0 | SL Trigger: 55000.0 | SL Limit: 54900.0
+2026-01-09 11:54:45,313 - INFO - OCO order placed successfully: Order List ID N/A
+2026-01-09 11:58:25,063 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-01-09 11:58:26,064 - INFO - Market order placed successfully | Order ID: 123456789
+2026-01-09 11:58:37,229 - INFO - Placing LIMIT order: SELL 0.001 BTCUSDT @ 60000.0
+2026-01-09 11:58:38,231 - INFO - Limit order placed successfully | Order ID: 123456789
+2026-01-09 11:58:49,327 - INFO - Placing STOP_LIMIT order: SELL 0.001 BTCUSDT | Stop: 55000.0 | Limit: 54900.0
+2026-01-09 11:58:50,328 - INFO - Stop-Limit order placed successfully: Order ID 123456789
+2026-01-09 11:59:01,890 - INFO - Placing OCO order: SELL 0.001 BTCUSDT | TP: 65000.0 | SL Trigger: 55000.0 | SL Limit: 54900.0
+2026-01-09 11:59:02,891 - INFO - OCO order placed successfully: Order List ID N/A
+2026-01-09 11:59:13,630 - INFO - Starting TWAP: BUY 0.01 BTCUSDT over 1 mins in 5 slices
+2026-01-09 12:12:17,607 - INFO - Executing command: src/main.py BTCUSDT BUY MARKET 0.001
+2026-01-09 12:12:17,609 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-01-09 12:12:18,610 - INFO - Market order placed successfully | Order ID: 123456789
+2026-01-09 14:11:09,328 - INFO - Executing command: src/main.py BTCUSDT BUY MARKET 0.001
+2026-01-09 14:11:09,329 - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-01-09 14:11:10,331 - INFO - Market order placed successfully | Order ID: 123456789
+2026-01-09 14:11:57,011 - INFO - Executing command: src/main.py BTCUSDT SELL LIMIT 0.001 --price 60000
+2026-01-09 14:11:57,012 - INFO - Placing LIMIT order: SELL 0.001 BTCUSDT @ 60000.0
+2026-01-09 14:11:58,013 - INFO - Limit order placed successfully | Order ID: 123456789
